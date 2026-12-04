@@ -1,0 +1,61 @@
+/* Netflix Content Intelligence Dashboard — global styling */
+
+#MainMenu, footer, header {visibility: hidden;}
+
+.stApp {
+    background: radial-gradient(circle at top left, #1a1a1a 0%, #141414 55%);
+}
+
+h1, h2, h3 {
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    color: #F5F5F1 !important;
+}
+
+.section-title {
+    color: #F5F5F1;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 1.6rem 0 0.6rem 0;
+    border-left: 4px solid #E50914;
+    padding-left: 0.6rem;
+}
+
+.hero-banner {
+    background: linear-gradient(120deg, rgba(229,9,20,0.18), rgba(20,20,20,0));
+    border: 1px solid #2A2A2A;
+    border-radius: 16px;
+    padding: 1.6rem 1.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.insight-card {
+    background: #1B1B1B;
+    border-left: 3px solid #E50914;
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.7rem;
+    color: #E5E5E5;
+    font-size: 0.94rem;
+}
+
+div[data-testid="stMetricValue"] { color: #F5F5F1; }
+
+.stTabs [data-baseweb="tab-list"] { gap: 6px; }
+.stTabs [data-baseweb="tab"] {
+    background-color: #1F1F1F;
+    border-radius: 8px 8px 0 0;
+    padding: 0.4rem 1rem;
+}
+.stTabs [aria-selected="true"] {
+    background-color: #E50914 !important;
+    color: white !important;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #0D0D0D;
+    border-right: 1px solid #2A2A2A;
+}

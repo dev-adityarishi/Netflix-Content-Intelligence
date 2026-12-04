@@ -1,0 +1,64 @@
+<svg width="100%" viewBox="0 0 680 566" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Netflix Content Intelligence Dashboard architecture</title>
+<desc>Notebook produces cleaned CSVs, which feed a Streamlit dashboard containing utils, components, and pages, deployed to Streamlit Community Cloud.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#888780" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<style>
+text { font-family: -apple-system, Helvetica, Arial, sans-serif; fill: #2C2C2A; }
+.th { font-size: 14px; font-weight: 500; }
+.ts { font-size: 12px; }
+.box-gray { fill: #F1EFE8; stroke: #5F5E5A; }
+.box-teal { fill: #E1F5EE; stroke: #0F6E56; }
+.box-amber { fill: #FAEEDA; stroke: #854F0B; }
+.box-green { fill: #EAF3DE; stroke: #3B6D11; }
+line { stroke: #888780; }
+</style>
+
+<g>
+<rect class="box-gray" x="40" y="40" width="170" height="56" rx="8" stroke-width="1"/>
+<text class="th" x="125" y="58" text-anchor="middle" dominant-baseline="central">Notebook</text>
+<text class="ts" x="125" y="76" text-anchor="middle" dominant-baseline="central">Cleaning + EDA</text>
+</g>
+
+<g>
+<rect class="box-gray" x="250" y="40" width="170" height="56" rx="8" stroke-width="1"/>
+<text class="th" x="335" y="58" text-anchor="middle" dominant-baseline="central">data/</text>
+<text class="ts" x="335" y="76" text-anchor="middle" dominant-baseline="central">Cleaned CSVs</text>
+</g>
+
+<line x1="210" y1="68" x2="248" y2="68" marker-end="url(#arrow)"/>
+<line x1="335" y1="96" x2="335" y2="138" marker-end="url(#arrow)"/>
+
+<g>
+<rect class="box-gray" x="40" y="140" width="600" height="290" rx="20" stroke-width="1"/>
+<text class="th" x="60" y="170">Streamlit dashboard app</text>
+<text class="ts" x="60" y="190">Modular, 11 pages</text>
+</g>
+
+<g>
+<rect class="box-teal" x="60" y="210" width="170" height="130" rx="12" stroke-width="1"/>
+<text class="th" x="145" y="244" text-anchor="middle" dominant-baseline="central">utils/</text>
+<text class="ts" x="145" y="266" text-anchor="middle" dominant-baseline="central">Load + filter data</text>
+</g>
+
+<g>
+<rect class="box-teal" x="250" y="210" width="170" height="130" rx="12" stroke-width="1"/>
+<text class="th" x="335" y="244" text-anchor="middle" dominant-baseline="central">components/</text>
+<text class="ts" x="335" y="266" text-anchor="middle" dominant-baseline="central">Shared UI pieces</text>
+</g>
+
+<g>
+<rect class="box-amber" x="440" y="210" width="170" height="130" rx="12" stroke-width="1.5"/>
+<text class="th" x="525" y="244" text-anchor="middle" dominant-baseline="central">pages/</text>
+<text class="ts" x="525" y="266" text-anchor="middle" dominant-baseline="central">11 pages</text>
+</g>
+
+<line x1="340" y1="430" x2="340" y2="468" marker-end="url(#arrow)"/>
+
+<g>
+<rect class="box-green" x="250" y="470" width="180" height="56" rx="8" stroke-width="1"/>
+<text class="th" x="340" y="488" text-anchor="middle" dominant-baseline="central">Deployed</text>
+<text class="ts" x="340" y="506" text-anchor="middle" dominant-baseline="central">Streamlit Cloud</text>
+</g>
+</svg>
